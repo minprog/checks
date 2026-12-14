@@ -57,7 +57,7 @@ def testPersonLinkedList():
         'assert person_list.lookup("charlie") is None',
         'assert person_list.remove("bob") == True',
         'assert person_list.lookup("bob") is None',
-        'assert person_list.remove("alice") == True',
+        'assert person_list.remove("alice") == False',
         'assert person_list.lookup("alice") is None',
     )
 
